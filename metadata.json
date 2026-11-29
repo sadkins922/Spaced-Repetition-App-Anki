@@ -1,0 +1,6 @@
+{
+  "name": "Lexicon",
+  "description": "Client-only English spaced repetition study app with FSRS scheduling, background WASM weight optimization, and full Anki .apkg import.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
